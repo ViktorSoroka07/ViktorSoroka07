@@ -20,6 +20,10 @@ Anthropic **Claude Certified Architect – Professional** · +3 more Anthropic c
 
 11+ years in software engineering, 7+ leading teams — front-end lead of the open-source [FOLIO](https://folio.org) library-services platform, where I created [ui-data-import](https://github.com/folio-org/ui-data-import), [ui-data-export](https://github.com/folio-org/ui-data-export) and [stripes-data-transfer-components](https://github.com/folio-org/stripes-data-transfer-components) (now a dependency of nine FOLIO modules) and reviewed 800+ PRs across 38 repos; lead front-end engineer on EBSCO Locate; [ReportPortal](https://reportportal.io) team lead; EPAM IMPACT CEO Award ×2.
 
+## Reading my contribution graph
+
+Most of those green squares are reviews, not commits — **334 pull-request reviews against 9 commits** in the 12 months to August 2026. That ratio is the job: I set direction and review at scale, and the code I write now lives mostly in private client repositories.
+
 ## Writing
 
 - [A convenient way of dealing with sessionStorage/localStorage in React](https://medium.com/@montanaqw5809/convenient-way-of-dealing-with-sessionstorage-in-react-3305eb1a8d1f)
