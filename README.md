@@ -2,13 +2,13 @@
 
 **AI Architect & Engineering Manager** — I build the systems that let AI coding agents do real software delivery.
 
-Since January 2026 I lead Gen AI SDLC transformation for a US financial-services enterprise at EPAM: principal author of an agent-orchestration platform (Claude Code, Gemini, Codex, Cursor) that delivers ~75% of sprint tasks through an AI pipeline at >95% first-run success — a ~46% reduction in engineering effort on production services.
+Since January 2026 I lead Gen AI SDLC transformation for a US financial-services enterprise at EPAM, architecting core subsystems of an agent-orchestration platform (Claude Code, Gemini, Codex, Cursor) that delivers ~75% of sprint tasks through an AI pipeline at >95% first-run success — a ~46% reduction in engineering effort on production services.
 
 ## What I work on
 
 - 🤖 **Multi-agent orchestration** — planning councils across Anthropic / Azure OpenAI / Google Gemini with LLM-as-judge evaluation and bias controls
 - 🔌 **MCP engineering** — clients, custom servers, per-run virtualization of agent tool surfaces
-- 📦 **Claude Code at product scale** — 80+ versioned skills, 28 specialist subagents, hooks, spec-driven workflows
+- 📦 **Claude Code at product scale** — a 90+ skill, 27-subagent library shipped as one versioned plugin, hooks, spec-driven workflows; plus the six-skill chain I wrote for my own daily delivery loop
 - 💰 **LLM cost engineering** — token-level telemetry, phase-attributed spend reporting
 - 🔐 **AI governance** — secure LLM gateways (Azure Entra ID + Key Vault), prompt-injection defense
 
@@ -18,7 +18,7 @@ Anthropic **Claude Certified Architect – Professional** · +3 more Anthropic c
 
 ## Background
 
-11+ years in software engineering, 7+ leading teams — front-end lead of the open-source [FOLIO](https://folio.org) library-services platform, [ReportPortal](https://reportportal.io) team lead, EPAM IMPACT CEO Award ×2.
+11+ years in software engineering, 7+ leading teams — front-end lead of the open-source [FOLIO](https://folio.org) library-services platform, where I created [ui-data-import](https://github.com/folio-org/ui-data-import), [ui-data-export](https://github.com/folio-org/ui-data-export) and [stripes-data-transfer-components](https://github.com/folio-org/stripes-data-transfer-components) (now a dependency of nine FOLIO modules) and reviewed 800+ PRs across 38 repos; lead front-end engineer on EBSCO Locate; [ReportPortal](https://reportportal.io) team lead; EPAM IMPACT CEO Award ×2.
 
 ## Writing
 
