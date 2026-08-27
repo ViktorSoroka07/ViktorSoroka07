@@ -22,7 +22,9 @@ Anthropic **Claude Certified Architect – Professional** · +3 more Anthropic c
 
 ## Reading my contribution graph
 
-Most of those green squares are reviews, not commits — **334 pull-request reviews against 9 commits** in the 12 months to August 2026. That ratio is the job: I set direction and review at scale, and the code I write now lives mostly in private client repositories.
+Most of those green squares are reviews, not commits — **334 pull-request reviews against 9 commits** in the 12 months to August 2026. That ratio is the job: I set direction and review at scale.
+
+This is also not all of it. My current client work runs through my EPAM account, [@viktor-soroka-epam](https://github.com/viktor-soroka-epam) — that graph carries the bulk of my day-to-day engineering, shown as private activity because the repositories are the client's.
 
 ## Writing
 
