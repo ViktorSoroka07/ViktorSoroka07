@@ -2,11 +2,11 @@
 
 **AI Architect & Engineering Manager** — I build the systems that let AI coding agents do real software delivery.
 
-Since January 2026 I lead Gen AI SDLC transformation for a US financial-services enterprise at EPAM, architecting core subsystems of an agent-orchestration platform (Claude Code, Gemini, Codex, Cursor) that delivers ~75% of sprint tasks through an AI pipeline at >95% first-run success — a ~46% reduction in engineering effort on production services.
+Since January 2026 I lead Gen AI SDLC transformation for a US financial-services enterprise at EPAM, architecting core subsystems of an agent-orchestration platform (Claude Code, Gemini, Codex, Cursor) that delivers up to ~75% of sprint tasks through an AI pipeline — a 40-46% reduction in engineering effort in measured months, with first-run success raised from 47% to 95% over six months on production services.
 
 ## What I work on
 
-- 🤖 **Multi-agent orchestration** — planning councils across Anthropic / Azure OpenAI / Google Gemini with LLM-as-judge evaluation and bias controls
+- 🤖 **Multi-agent orchestration** — planning councils across Anthropic / Azure OpenAI / Google Gemini with LLM-as-judge evaluation
 - 🔌 **MCP engineering** — clients, custom servers, per-run virtualization of agent tool surfaces
 - 📦 **Claude Code at product scale** — a 90+ skill, 27-subagent library shipped as one versioned plugin, hooks, spec-driven workflows; plus [claude-delivery-skills](https://github.com/ViktorSoroka07/claude-delivery-skills), the open-source plugin distilled from my daily delivery loop
 - 💰 **LLM cost engineering** — token-level telemetry, phase-attributed spend reporting
