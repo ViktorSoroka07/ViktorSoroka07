@@ -8,7 +8,7 @@ Since January 2026 I lead Gen AI SDLC transformation for a US financial-services
 
 - 🤖 **Multi-agent orchestration** — planning councils across Anthropic / Azure OpenAI / Google Gemini with LLM-as-judge evaluation and bias controls
 - 🔌 **MCP engineering** — clients, custom servers, per-run virtualization of agent tool surfaces
-- 📦 **Claude Code at product scale** — a 90+ skill, 27-subagent library shipped as one versioned plugin, hooks, spec-driven workflows; plus the six-skill chain I wrote for my own daily delivery loop
+- 📦 **Claude Code at product scale** — a 90+ skill, 27-subagent library shipped as one versioned plugin, hooks, spec-driven workflows; plus [claude-delivery-skills](https://github.com/ViktorSoroka07/claude-delivery-skills), the open-source plugin distilled from my daily delivery loop
 - 💰 **LLM cost engineering** — token-level telemetry, phase-attributed spend reporting
 - 🔐 **AI governance** — secure LLM gateways (Azure Entra ID + Key Vault), prompt-injection defense
 
