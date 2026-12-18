@@ -7,6 +7,7 @@ Since January 2026 I lead Gen AI SDLC transformation for a US financial-services
 ## Now
 
 - 📦 **[claude-delivery-skills](https://github.com/ViktorSoroka07/claude-delivery-skills)** — my open-source Claude Code plugin that hardens the path from idea to merged PR: skills, agent types and hooks, each rule paid for by a real incident
+- 🎯 **[claude-cert-prep](https://github.com/ViktorSoroka07/claude-cert-prep)** — practice for Anthropic's Claude certifications, built like an agent pipeline: a Claude Code skill turns any quiz found online (PDF, screenshot, saved page) into a question bank, code measures the cues that give answers away, and agents check each key against current docs
 - 🎓 **[workshop-ts](https://github.com/ViktorSoroka07/workshop-ts)** — a hands-on TypeScript workshop, one topic per folder, through to the TypeScript 7 native compiler
 - 🧭 Coaching engineering teams on Claude Code, GitHub Copilot and Cursor
 
